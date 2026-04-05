@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopNow - E-commerce</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">ShopNow</div>
+  <a href="cart.html" class="cart-link">🛒 Cart <span id="cartCount">0</span></a>
+</header>
+
+<!-- MAIN PRODUCT -->
+<section class="product-wrapper">
+  <div class="image-section">
+    <img id="mainImage" src="assets/images/img1.jpg" class="main-image" />
+    <div class="thumbs">
+      <img src="assets/images/img1.jpg" class="thumb active">
+      <img src="assets/images/img2.jpg" class="thumb">
+      <img src="assets/images/img3.jpg" class="thumb">
+      <img src="assets/images/img2.jpg" class="thumb">
+      <img src="assets/images/img3.jpg" class="thumb">
+    </div>
+  </div>
+
+  <div class="details-section">
+    <h1>Wireless Noise Cancelling Headphones</h1>
+    <!-- Rating System -->
+    <div class="rating-container">
+      <div id="averageRating" class="average-rating">⭐⭐⭐⭐☆ <span id="ratingCount">(0 reviews)</span></div>
+      <div class="customer-rating">
+        <span>Rate this product: </span>
+        <span class="stars">
+          <span class="star" data-value="1">☆</span>
+          <span class="star" data-value="2">☆</span>
+          <span class="star" data-value="3">☆</span>
+          <span class="star" data-value="4">☆</span>
+          <span class="star" data-value="5">☆</span>
+        </span>
+      </div>
+    </div>
+
+    <div class="price-box">
+      <span class="price">₹2,999</span>
+      <span class="discount">20% OFF</span>
+    </div>
+    <div class="old-price">₹3,999</div>
+    <p class="description">Premium wireless headphones with active noise cancellation, crystal-clear sound, and up to 30 hours battery life.</p>
+
+    <div class="quantity-box">
+      <button id="decrease">−</button>
+      <span id="qty">1</span>
+      <button id="increase">+</button>
+    </div>
+    <p class="total-price">Total: ₹<span id="totalPrice">2999</span></p>
+    <button id="addToCart" class="add-cart-btn">Add to Cart</button>
+
+    <ul class="benefits">
+      <li>✔ Free Delivery</li>
+      <li>✔ 7-Day Replacement</li>
+      <li>✔ 1-Year Warranty</li>
+    </ul>
+  </div>
+</section>
+
+<!-- RELATED PRODUCTS -->
+<section class="related-products">
+  <h2>Other Products You May Like</h2>
+  <div class="product-grid">
+    <!-- Product 1 -->
+    <div class="product-card" data-name="Bluetooth Earbuds" data-price="1499">
+      <img src="assets/images/img2.jpg" alt="Bluetooth Earbuds">
+      <h4>Bluetooth Earbuds</h4>
+      <p class="price">₹1,499</p>
+      <p class="old-price">₹1,999</p>
+      <div class="rating-mini">⭐⭐⭐⭐☆</div>
+       <p class="description">cancellation, crystal-clear sound, and up to 30 hours battery life.</p>
+
+      <button class="add-cart-btn">Add to Cart</button>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card" data-name="Smart Watch" data-price="2499">
+      <img src="assets/images/img3.jpg" alt="Smart Watch">
+      <h4>Smart Watch</h4>
+      <p class="price">₹2,499</p>
+      <p class="old-price">₹3,199</p>
+      <div class="rating-mini">⭐⭐⭐⭐☆</div>
+      <p class="description">Premium wireless headphones with active noise cancellation, crystal-clear sound, and up to 30 hours battery life.</p>
+
+      <button class="add-cart-btn">Add to Cart</button>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card" data-name="Gaming Headset" data-price="1999">
+      <img src="assets/images/img1.jpg" alt="Gaming Headset">
+      <h4>Gaming Headset</h4>
+      <p class="price">₹1,999</p>
+      <p class="old-price">₹2,599</p>
+      <div class="rating-mini">⭐⭐⭐☆☆</div>
+       <p class="description">Premium wireless headphones with active noise cancellation, crystal-clear sound, and up to 30 hours battery life.</p>
+
+      <button class="add-cart-btn">Add to Cart</button>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card" data-name="Portable Speaker" data-price="1299">
+      <img src="assets/images/img3.jpg" alt="Portable Speaker">
+      <h4>Portable Speaker</h4>
+      <p class="price">₹1,299</p>
+      <p class="old-price">₹1,799</p>
+      <div class="rating-mini">⭐⭐⭐⭐☆</div>
+      <p class="description">Premium wireless headphones with active noise cancellation, crystal-clear sound, and up to 30 hours battery life.</p>
+
+      <button class="add-cart-btn">Add to Cart</button>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>

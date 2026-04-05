@@ -1,0 +1,18 @@
+/* Simple animations for product cards and buttons */
+.product-card,
+.add-cart-btn,
+.checkout-btn,
+.place-order-btn {
+  transition: all 0.3s ease-in-out;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+}
+
+.add-cart-btn:hover,
+.checkout-btn:hover,
+.place-order-btn:hover {
+  transform: scale(1.05);
+}
